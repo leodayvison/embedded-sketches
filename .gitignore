@@ -1,0 +1,44 @@
+# ---------------------------------
+# 1. Pastas de Compilação (O LIXO)
+# ---------------------------------
+# O IDE cria essas pastas toda vez que você compila.
+# Elas são pesadas e inúteis para o Git.
+Debug/
+Release/
+build/
+Bin/
+
+# ---------------------------------
+# 2. Arquivos Gerados (Binários)
+# ---------------------------------
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.o
+*.d
+*.srec
+
+# ---------------------------------
+# 3. Arquivos do CubeMX / CubeIDE
+# ---------------------------------
+# Backups automáticos do arquivo de configuração (.ioc)
+*.ioc.bak
+
+# Configurações de Debug locais (seus breakpoints, etc)
+*.launch
+
+# ---------------------------------
+# 4. Arquivos do Eclipse (IDE)
+# ---------------------------------
+.settings/
+.metadata/
+.lock
+*.prefs
+
+# ---------------------------------
+# 5. Arquivos do Sistema Operacional
+# ---------------------------------
+.DS_Store
+Thumbs.db
